@@ -1,4 +1,4 @@
-date,opening_egp,receipts_egp,payments_egp,closing_egp
-2026-12-01,50000,23550,11200,62350
-2026-12-02,62350,20900,14800,68450
-2026-12-03,68450,18100,9600,76950
+date,company,opening_egp,receipts_egp,payments_egp,closing_egp
+2026-12-01,SAMPLE Trading Co.,50000,23550,11200,62350
+2026-12-02,SAMPLE Trading Co.,62350,20900,14800,68450
+2026-12-03,SAMPLE Trading Co.,68450,18100,9600,76950
